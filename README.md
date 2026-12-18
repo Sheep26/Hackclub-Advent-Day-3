@@ -19,3 +19,4 @@ This excludes coupons or special offers
 ![Schematic](assets/schematic.png)
 ![PCB in editor](assets/pcbeditor.png)
 ![3D PCB](assets/pcb3d.png)
+![3D PCB Back](assets/pcb3dback.png)
