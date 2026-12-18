@@ -10,9 +10,9 @@ Designing everything so tightly together allows me to maintain space on the boar
 [![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?github=https://github.com/Sheep26/Hackclub-Advent-Day-3)
 
 ## BOM
-PCB Price: $3.10
-Ecomic PCBA Price: $15.27
-Total Price: $18.37
+PCB Price: $3.10  
+Ecomic PCBA Price: $15.27  
+Total Price: $18.37  
 This excludes coupons or special offers
 
 ## Screenshots
