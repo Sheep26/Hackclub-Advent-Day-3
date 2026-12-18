@@ -12,6 +12,7 @@ Designing everything so tightly together allows me to maintain space on the boar
 ## BOM
 PCB Price: $3.10
 Ecomic PCBA Price: $15.27
+Total Price: $18.37
 This excludes coupons or special offers
 
 ## Screenshots
